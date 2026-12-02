@@ -1,0 +1,25 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "com.multicore.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "mixins": [
+        "server.MinecraftServerMixin",
+        "server.ServerTickParallelMixin",
+        "server.ServerChunkManagerMixin",
+        "server.ThreadedAnvilChunkStorageMixin",
+        "server.EntityTickParallelMixin",
+        "entity.EntityTrackingMixin",
+        "world.ServerWorldMixin",
+        "world.LightingProviderMixin",
+        "ai.PathfindingMixin",
+        "ai.GoalSelectorMixin"
+    ],
+    "client": [
+        "client.ClientWorldMixin",
+        "client.ClientChunkManagerMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

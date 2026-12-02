@@ -1,0 +1,31 @@
+{
+    "schemaVersion": 1,
+    "id": "multicore",
+    "version": "${version}",
+    "name": "MultiCore",
+    "description": "Forces Minecraft to utilize all available CPU cores by parallelizing server ticks, chunk generation, entity AI, pathfinding, and lighting calculations.",
+    "authors": [
+        "MultiCore Team"
+    ],
+    "contact": {},
+    "license": "MIT",
+    "icon": "",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.multicore.MultiCoreMod"
+        ],
+        "client": [
+            "com.multicore.client.MultiCoreClient"
+        ]
+    },
+    "mixins": [
+        "multicore.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.20.0",
+        "minecraft": "26.3",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
+}
